@@ -7,7 +7,7 @@ from sklearn.model_selection import train_test_split
 from sklearn.metrics import mean_absolute_error, r2_score
 
 st.set_page_config(
-    page_title="СППР пріоритетності евакуації",
+    page_title="Оцінювання пріоритетності евакуації постраждалих",
     page_icon="🚑",
     layout="wide",
 )
@@ -235,9 +235,10 @@ def generate_scenario_df(scenario_name: str, mlp: MLPRegressor, seed: int = 42) 
 mlp_model, nn_metrics = train_neural_network()
 
 # --- Інтерфейс ---
-st.title("🚑 СППР оцінювання пріоритетності евакуації постраждалих")
+st.title("🚑 Оцінювання пріоритетності евакуації постраждалих на основі багатокритеріального аналізу даних")
 st.caption(
-    "Модуль інформаційної підтримки (нечітка логіка Mamdani + нейромережа MLP + коефіцієнт достовірності). "
+    "Метод оцінювання пріоритетності на основі багатокритеріального аналізу даних "
+    "(нечітка логіка Mamdani + нейромережа MLP + коефіцієнт достовірності). "
     "Остаточне рішення завжди приймає медичний працівник."
 )
 
